@@ -1,0 +1,471 @@
+
+/* Large Desktop Styles (1400px and above) */
+@media screen and (min-width: 1400px) {
+    .login-container {
+        width: 400px;
+        padding: 50px;
+    }
+    
+    h2 {
+        font-size: 2em;
+    }
+    
+    .input-group input {
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    .login-btn {
+        padding: 12px;
+        font-size: 18px;
+    }
+}
+
+/* Desktop Styles (1200px to 1399px) */
+@media screen and (max-width: 1399px) {
+    .login-container {
+        width: 380px;
+    }
+}
+
+/* Small Desktop / Large Tablet Styles (992px to 1199px) */
+@media screen and (max-width: 1199px) {
+    .container {
+        margin: 80px 20px;
+    }
+    
+    .login-container {
+        width: 360px;
+        padding: 35px;
+    }
+    
+    .title {
+        font-size: 1.4em;
+    }
+    
+    header {
+        padding: 18px;
+        border-radius: 80px;
+    }
+    
+    nav button {
+        font-size: 1.3em;
+        padding: 8px 18px;
+    }
+}
+
+/* Tablet Styles (768px to 991px) */
+@media screen and (max-width: 991px) {
+    .container {
+        margin: 60px 15px;
+    }
+    
+    .login-container {
+        width: 340px;
+        padding: 30px;
+    }
+    
+    h2 {
+        font-size: 1.6em;
+        margin-bottom: 20px;
+    }
+    
+    .input-group {
+        margin-bottom: 18px;
+    }
+    
+    .input-group label {
+        font-size: 0.95em;
+    }
+    
+    .input-group input {
+        padding: 9px;
+        font-size: 13px;
+    }
+    
+    .login-btn {
+        padding: 9px;
+        font-size: 15px;
+    }
+    
+    .headerContainer {
+        margin: 0 15px;
+    }
+    
+    .logo img {
+        width: 140px;
+        height: auto;
+    }
+    
+    nav {
+        margin-right: 20px;
+    }
+    
+    nav button {
+        font-size: 1.2em;
+        padding: 8px 16px;
+    }
+    
+    .title {
+        font-size: 1.3em;
+        padding: 8px 16px;
+    }
+    
+    header {
+        padding: 15px;
+        border-radius: 60px;
+    }
+}
+
+/* Mobile Landscape Styles (576px to 767px) */
+@media screen and (max-width: 767px) {
+    .container {
+        margin: 40px 15px;
+    }
+    
+    .login-container {
+        width: 100%;
+        max-width: 400px;
+        padding: 25px;
+    }
+    
+    h2 {
+        font-size: 1.5em;
+        margin-bottom: 18px;
+    }
+    
+    img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .input-group {
+        margin-bottom: 16px;
+    }
+    
+    .input-group label {
+        font-size: 0.9em;
+        margin-bottom: 4px;
+    }
+    
+    .input-group input {
+        padding: 8px;
+        font-size: 13px;
+    }
+    
+    .login-btn {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .error {
+        font-size: 12px;
+        margin-top: 8px;
+    }
+    
+    .headerContainer {
+        flex-direction: column;
+        gap: 10px;
+        margin: 0 10px;
+    }
+    
+    .logo img {
+        width: 120px;
+    }
+    
+    nav {
+        margin-right: 0;
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav button {
+        font-size: 1.1em;
+        padding: 8px 20px;
+        width: auto;
+        min-width: 120px;
+    }
+    
+    .title {
+        font-size: 1.2em;
+        padding: 6px 14px;
+    }
+    
+    header {
+        padding: 12px;
+        border-radius: 40px;
+    }
+}
+
+/* Mobile Portrait Styles (up to 575px) */
+@media screen and (max-width: 575px) {
+    .container {
+        margin: 30px 10px;
+    }
+    
+    .login-container {
+        padding: 20px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+    
+    h2 {
+        font-size: 1.3em;
+        margin-bottom: 15px;
+    }
+    
+    img {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .input-group {
+        margin-bottom: 14px;
+    }
+    
+    .input-group label {
+        font-size: 0.85em;
+        margin-bottom: 3px;
+    }
+    
+    .input-group input {
+        padding: 7px;
+        font-size: 12px;
+    }
+    
+    .login-btn {
+        padding: 8px;
+        font-size: 13px;
+    }
+    
+    .logo img {
+        width: 100px;
+    }
+    
+    nav button {
+        font-size: 1em;
+        padding: 6px 16px;
+        min-width: 100px;
+    }
+    
+    .title {
+        font-size: 1.1em;
+        padding: 5px 12px;
+    }
+    
+    header {
+        padding: 10px;
+        border-radius: 30px;
+        box-shadow: 5px 3px 20px var(--amber);
+    }
+}
+
+/* Small Mobile Devices (up to 375px) */
+@media screen and (max-width: 375px) {
+    .container {
+        margin: 20px 8px;
+    }
+    
+    .login-container {
+        padding: 15px;
+    }
+    
+    h2 {
+        font-size: 1.2em;
+        margin-bottom: 12px;
+    }
+    
+    img {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .input-group label {
+        font-size: 0.8em;
+    }
+    
+    .input-group input {
+        padding: 6px;
+        font-size: 11px;
+    }
+    
+    .login-btn {
+        padding: 7px;
+        font-size: 12px;
+    }
+    
+    .error {
+        font-size: 11px;
+    }
+    
+    .logo img {
+        width: 80px;
+    }
+    
+    nav button {
+        font-size: 0.9em;
+        padding: 5px 12px;
+        min-width: 80px;
+    }
+    
+    .title {
+        font-size: 1em;
+        padding: 4px 10px;
+    }
+    
+    header {
+        padding: 8px;
+        border-radius: 20px;
+    }
+}
+
+/* Extra Small Devices (up to 320px) */
+@media screen and (max-width: 320px) {
+    .login-container {
+        padding: 12px;
+    }
+    
+    h2 {
+        font-size: 1.1em;
+    }
+    
+    img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .input-group input {
+        padding: 5px;
+    }
+    
+    .login-btn {
+        padding: 6px;
+    }
+    
+    nav button {
+        font-size: 0.85em;
+        padding: 4px 10px;
+        min-width: 70px;
+    }
+}
+
+/* Landscape Mode for Mobile Devices */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .container {
+        margin: 20px auto;
+    }
+    
+    .login-container {
+        padding: 15px;
+    }
+    
+    img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    h2 {
+        margin-bottom: 10px;
+    }
+    
+    .input-group {
+        margin-bottom: 10px;
+    }
+}
+
+/* High Resolution / Retina Displays */
+@media screen and (-webkit-min-device-pixel-ratio: 2), 
+       screen and (min-resolution: 192dpi) {
+    .login-container {
+        box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+}
+
+/* Dark Mode Support */
+/* @media (prefers-color-scheme: dark) {
+    :root {
+        --white: #f5f5f5;
+    }
+    
+    body {
+        background-color: #1a1a1a;
+    }
+    
+    .login-container {
+        background: #2d2d2d;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    
+    .input-group label {
+        color: var(--amber);
+    }
+    
+    .input-group input {
+        background: #3d3d3d;
+        border-color: #555;
+        color: var(--white);
+    }
+    
+    .input-group input:focus {
+        border-color: var(--amber);
+    }
+    
+    h2 {
+        color: var(--amber);
+    }
+} */
+
+/* Print Styles */
+@media print {
+    .login-container {
+        box-shadow: none;
+        border: 1px solid #ccc;
+    }
+    
+    .login-btn {
+        background: #ccc;
+        color: black;
+    }
+    
+    nav, header {
+        display: none;
+    }
+}
+
+/* Accessibility - Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .login-btn {
+        transition: none;
+    }
+    
+    nav button {
+        transition: none;
+    }
+    
+    nav button:hover {
+        transform: none;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --navy: #000080;
+        --amber: #FFB700;
+    }
+    
+    .login-container {
+        border: 2px solid var(--navy);
+    }
+    
+    .input-group input {
+        border: 2px solid var(--navy);
+    }
+    
+    .input-group input:focus {
+        border: 3px solid var(--amber);
+    }
+    
+    .login-btn {
+        border: 2px solid var(--white);
+    }
+}

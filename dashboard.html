@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Home Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="dashboardmedia.css">
+</head>
+<body>
+   
+<header>
+     <div class="headerContainer">
+        <div class="logo"><img src="Plan de travail 12 copie 3-100.jpg" width="80px" alt=""></div>
+         <span class="title">CEA <br>TECH FUSION BOOTCAMP 1.0</span>
+         <nav>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+        </nav>
+     </div>
+     </header>
+
+
+    <div class="main">
+           <h2 id="welcomeText"></h2>
+           
+        <h1>Home Control Panel</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Living Room Light</h3>
+                <p>Status: <span id="lightStatus">OFF</span></p>
+                <button onclick="toggleLight()">Toggle</button>
+            </div>
+
+            <div class="card">
+                <h3>Temperature</h3>
+                <p><span id="tempValue">22</span>°C</p>
+                <input type="range" min="16" max="30" value="22" 
+                       oninput="changeTemp(this.value)">
+            </div>
+
+            <div class="card">
+                <h3>Heater</h3>
+                <p><span id="heaterValue">22</span>°C</p>
+                <input type="range" min="16" max="30" value="22" 
+                       oninput="heaterchange(this.value)">
+            </div>
+
+            <div class="card">
+                <h3>Door Lock</h3>
+                <p>Status: <span id="doorStatus">Locked</span></p>
+                <button onclick="toggleDoor()">Toggle</button>
+            </div>
+
+            <div class="card">
+                <h3>Alarm System</h3>
+                <p>Status: <span id="securityStatus">Inactive</span></p>
+                <button onclick="toggleSecurity()">Activate</button>
+            </div>
+            
+        </div>
+    </div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
